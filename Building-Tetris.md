@@ -10,9 +10,9 @@ Before you are able to deploy Tetris to your Adruino you have to set at least 1 
 If you are sure about which port and speed is always used, please feel free to add it to your `~/.bashrc`
 
 # Building Tetris
-`make build`: will build the entire Tetris software
-
 `make all`: will build the entire Tetris software and will upload it automatically to your Arduino using AVRDUDE
+
+`make build`: will build the entire Tetris software
 
 `make size`: Will tell you the exact sizes of the Tetris build
 
